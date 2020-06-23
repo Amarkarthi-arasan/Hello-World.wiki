@@ -1,5 +1,3 @@
-**Shortcuts in Eclipse**
-
 You should try to keep your hands on the keyboard because the less you touch the mouse, the more code you can write. With these shortcuts, I am trying to keep the leave the mouse alone and control the IDE completely using the keyboard. What do you think is faster: pressing ALT + C or right-clicking the project, selecting Team -> Commit?
 
 It is said that if a function does not have a key binding, it is useless. Below you will find a set of essential keyboard shortcuts that I love. These shortcuts are set up by default, so they should all work out of the box.
